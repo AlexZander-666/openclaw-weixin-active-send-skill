@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Weixin Active Send"
+  short_description: "Recover and verify OpenClaw Weixin sending"
+  default_prompt: "Use $openclaw-weixin-active-send to reconnect OpenClaw Weixin and prove outbound delivery."
